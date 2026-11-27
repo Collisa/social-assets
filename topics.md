@@ -28,6 +28,11 @@ Regels voor de taak:
 | W3 Sentry in elk project | LinkedIn + Instagram + story concept (week 48) |
 | A3 AI sorteert mails en aanvragen voor | LinkedIn + Instagram + story concept (week 48) |
 | TikTok: Je website geeft een fout. Wie merkt het? (W3) | idee, op te nemen (week 48) |
+| C2 MediFootz TextMeet | LinkedIn + Instagram + story concept (week 49) |
+| W5 Wat is een API-koppeling? | LinkedIn- + Instagram-carrousel + story concept (week 49) |
+| T2 Contrast: 3:1 en 4,5:1 | LinkedIn- + Instagram-carrousel concept, story-beeld klaar (week 49) |
+| A7 Home repo die AI aanstuurt | LinkedIn + Instagram concept, story-beeld klaar (week 49) |
+| W4 Overname van een bestaande site | LinkedIn + Instagram concept, story-beeld klaar (week 49) |
 
 ## Open
 
@@ -35,7 +40,7 @@ Regels voor de taak:
 | # | Onderwerp | Wat vaststaat | Status |
 |---|---|---|---|
 | C1 | BatSync (Webbureau Batman) | WooCommerce-koppeling met CycleSoftware voor fietswinkels. Gebouwd voor Webbureau Batman (Aarschot), voor hun fietswinkelklanten. Overgedragen aan Batman voor verdere ontwikkeling in huis; Collisa host en ondersteunt. Batman gaf toestemming om het te tonen. | concept (week 48) |
-| C2 | MediFootz TextMeet | Interne planningskalender met klantgegevens, gebouwd met Filament. Stuurt automatische herinneringen per mail en sms. Sinds de herinneringen zijn vergeten afspraken verdwenen en kwamen klanten veel vaker opdagen. | open |
+| C2 | MediFootz TextMeet | Interne planningskalender met klantgegevens, gebouwd met Filament. Stuurt automatische herinneringen per mail en sms. Sinds de herinneringen zijn vergeten afspraken verdwenen en kwamen klanten veel vaker opdagen. | concept (week 49) |
 | C3 | Collibri Transport-website | Opnieuw opgebouwd vanaf nul op basis van het bestaande ontwerp, nadat het vorige bureau moeilijk bereikbaar en duur bleek. Collisa host en ondersteunt. | open |
 | C4 | K-TEG-website (Hasselt) | Website en CMS gebouwd, ontwerp aangeleverd door K-TEG. De configurator en webshop zijn NIET van Lisa: niet claimen. Collisa host en ondersteunt. | open |
 | C5 | Kia Ora: MyTourist-integratie | Pas gebruiken zodra de MyTourist-integratie in `main` zit van de repo `odin-europe/kia-ora`. De taak kijkt dat elke week na (leesrechten volstaan; zoek in `main` naar de MyTourist BookingSystem-adapter). Inhoud: bezette dagen worden live uit MyTourist gelezen, en bij het verzenden van een aanvraag wordt de beschikbaarheid live gecontroleerd. Details uit de repo halen, niets verzinnen. | wacht op main |
@@ -48,8 +53,8 @@ Regels voor de taak:
 | W1 | Communicatie in gewone taal | Kern van de Collisa-pitch: vlotte, betrouwbare communicatie zonder jargon. Antwoord op aanvragen binnen 1 werkdag. | open |
 | W2 | "Als het technisch kan, bouw ik het" | Websites, webapps en API-koppelingen. Ook kleine projecten zijn welkom. | open |
 | W3 | Sentry in elk project | Elk project heeft automatische foutopvolging, ook in elk Care-pakket. Uitleggen wat dat voor een klant betekent. | concept (week 48) |
-| W4 | Overname van een bestaande site | Overnamecheck vanaf €250 (webapps en koppelingen vanaf €500), verrekend als de klant binnen 30 dagen instapt in Care. | open |
-| W5 | Wat is een API-koppeling? | Uitleg in gewone taal, met BatSync als voorbeeld (systemen die automatisch met elkaar praten). | open |
+| W4 | Overname van een bestaande site | Overnamecheck vanaf €250 (webapps en koppelingen vanaf €500), verrekend als de klant binnen 30 dagen instapt in Care. | concept (week 49) |
+| W5 | Wat is een API-koppeling? | Uitleg in gewone taal, met BatSync als voorbeeld (systemen die automatisch met elkaar praten). | concept (week 49) |
 | W6 | Duidelijke afspraken | Offertes 30 dagen geldig, 3 maanden garantie na oplevering, 10 werkdagen om een oplevering na te kijken. | concept (week 47) |
 | W7 | Geen 'code slop' in mijn projecten | Lisa pakt 'code slop' aan: slordige, overbodige of te ingewikkelde code (vaak door AI gegenereerd). Ze is daar sinds nov 2026 mee bezig en past het toe in haar projecten. Invalshoek voor de klant: code die leesbaar, onderhoudbaar en overdraagbaar blijft. Geen cijfers of voorbeelden verzinnen; concrete voorbeelden bij Lisa of in haar repos halen. | open |
 
@@ -57,7 +62,7 @@ Regels voor de taak:
 | # | Onderwerp | Wat vaststaat | Status |
 |---|---|---|---|
 | T1 | Toegankelijkheid in 30 seconden: focus zichtbaar houden | Uit het Kia Ora-rapport: duidelijke focusring bij toetsenbordgebruik. | open |
-| T2 | Contrast: waarom 3:1 en 4,5:1? | Uit het Kia Ora-rapport: veldranden van 1,58:1 naar 3,32:1. | open |
+| T2 | Contrast: waarom 3:1 en 4,5:1? | Uit het Kia Ora-rapport: veldranden van 1,58:1 naar 3,32:1. | concept (week 49) |
 | T3 | Ik volg Practical Accessibility (Sara Soueidan) | Lisa volgt de cursus in november 2026. Wat ze leert, past ze toe in haar projecten. | open |
 | T5 | Van manusje van alles naar developer | Lisa leerde programmeren bij Collibri Transport en bouwde Collibri Tools in haar eigen tijd. Persoonlijk verhaal: eerst bij Lisa checken. | wacht op info |
 
@@ -91,5 +96,5 @@ kanttekeningen (kosten, privacy, waar AI fouten maakt).
 | A4 | Een website laten maken door AI: waar je op moet letten | Invalshoek uit de Kia Ora-audit: een automatische check vond 0 problemen, handmatig testen vond er 8. Gegenereerde sites testen op toegankelijkheid, beveiliging en onderhoud. Geen algemene cijfers verzinnen. | open |
 | A5 | Wanneer een AI-chat op je site zinvol is (en wanneer niet) | Concept. Pas na C5 linken aan Kia Ora / MyTourist, en enkel met feiten uit die repo. | open |
 | A6 | Automatische herinneringen: kleine automatisering, groot effect | Brug naar C2 MediFootz TextMeet: geen AI, maar wel automatisering die vergeten afspraken liet verdwijnen. Toont dat de juiste automatisering belangrijker is dan het label 'AI'. | open |
-| A7 | Eén 'home repo' die AI aanstuurt voor al mijn projecten | Lisa bouwt een centrale repo met de afspraken en instructies waarmee ze AI aanstuurt in al haar repos (nov 2026, in uitvoering, al toegepast in haar projecten). Voordeel: elk project volgt dezelfde regels, consequent werk. Uitleggen in gewone taal, niet te technisch. | open |
+| A7 | Eén 'home repo' die AI aanstuurt voor al mijn projecten | Lisa bouwt een centrale repo met de afspraken en instructies waarmee ze AI aanstuurt in al haar repos (nov 2026, in uitvoering, al toegepast in haar projecten). Voordeel: elk project volgt dezelfde regels, consequent werk. Uitleggen in gewone taal, niet te technisch. | concept (week 49) |
 | A8 | Skills tegen slop en overbodige comments | Lisa schrijft eigen AI-skills die 'slop' en een overkill aan comments in code tegengaan (nov 2026, in uitvoering, al toegepast in haar projecten). Past bij A1, A7 en W7: niet in dezelfde week posten als W7. Invalshoek: AI mag meebouwen, maar het resultaat moet net en begrijpelijk zijn. | open |
