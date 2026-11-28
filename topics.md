@@ -30,9 +30,9 @@ Regels voor de taak:
 | TikTok: Je website geeft een fout. Wie merkt het? (W3) | idee, op te nemen (week 48) |
 | C2 MediFootz TextMeet | LinkedIn + Instagram + story concept (week 49) |
 | W5 Wat is een API-koppeling? | LinkedIn- + Instagram-carrousel + story concept (week 49) |
-| T2 Contrast: 3:1 en 4,5:1 | LinkedIn- + Instagram-carrousel concept, story-beeld klaar (week 49) |
-| A7 Home repo die AI aanstuurt | LinkedIn + Instagram concept, story-beeld klaar (week 49) |
-| W4 Overname van een bestaande site | LinkedIn + Instagram concept, story-beeld klaar (week 49) |
+| T2 Contrast: 3:1 en 4,5:1 | LinkedIn- + Instagram-carrousel + story concept (week 49) |
+| A7 Home repo die AI aanstuurt | LinkedIn + Instagram + story concept (week 49) |
+| W4 Overname van een bestaande site | LinkedIn + Instagram + story concept (week 49) |
 
 ## Open
 
