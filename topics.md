@@ -43,6 +43,8 @@ Regels voor de taak:
 | A4 Een website laten maken door AI: waar je op let | LinkedIn- + Instagram-carrousel + story concept (week 51) |
 | T3 Ik volg Practical Accessibility | LinkedIn + Instagram + story concept (week 51) |
 | A2 AI + je bestaande systemen | LinkedIn- + Instagram-carrousel + story concept (week 51) |
+| A5 Wanneer een AI-chat op je site zinvol is | LinkedIn- + Instagram-carrousel + story concept (week 52), zonder link naar Kia Ora |
+| A8 Skills tegen slop en overbodige comments | LinkedIn + Instagram + story concept (week 52) |
 
 ## Open
 
@@ -104,7 +106,7 @@ kanttekeningen (kosten, privacy, waar AI fouten maakt).
 | A2 | AI + je bestaande systemen | Waar AI echt helpt: als het gekoppeld is aan wat je al gebruikt (webshop, agenda, boekhouding). Koppelingen bouwen is Lisa's sterkte (zie BatSync). Concept, geen klantcase. | concept (week 51) |
 | A3 | Repetitieve mails en aanvragen laten voorsorteren door AI | Concept voor kmo's: aanvragen samenvatten, labelen of een conceptantwoord klaarzetten, de mens beslist. Kanttekening: privacy en controle. | concept (week 48) |
 | A4 | Een website laten maken door AI: waar je op moet letten | Invalshoek uit de Kia Ora-audit: een automatische check vond 0 problemen, handmatig testen vond er 8. Gegenereerde sites testen op toegankelijkheid, beveiliging en onderhoud. Geen algemene cijfers verzinnen. | concept (week 51) |
-| A5 | Wanneer een AI-chat op je site zinvol is (en wanneer niet) | Concept. Pas na C5 linken aan Kia Ora / MyTourist, en enkel met feiten uit die repo. | open |
+| A5 | Wanneer een AI-chat op je site zinvol is (en wanneer niet) | Concept. Pas na C5 linken aan Kia Ora / MyTourist, en enkel met feiten uit die repo. | concept (week 52) |
 | A6 | Automatische herinneringen: kleine automatisering, groot effect | Brug naar C2 MediFootz TextMeet: geen AI, maar wel automatisering die vergeten afspraken liet verdwijnen. Toont dat de juiste automatisering belangrijker is dan het label 'AI'. | concept (week 50) |
 | A7 | Eén 'home repo' die AI aanstuurt voor al mijn projecten | Lisa bouwt een centrale repo met de afspraken en instructies waarmee ze AI aanstuurt in al haar repos (nov 2026, in uitvoering, al toegepast in haar projecten). Voordeel: elk project volgt dezelfde regels, consequent werk. Uitleggen in gewone taal, niet te technisch. | concept (week 49) |
-| A8 | Skills tegen slop en overbodige comments | Lisa schrijft eigen AI-skills die 'slop' en een overkill aan comments in code tegengaan (nov 2026, in uitvoering, al toegepast in haar projecten). Past bij A1, A7 en W7: niet in dezelfde week posten als W7. Invalshoek: AI mag meebouwen, maar het resultaat moet net en begrijpelijk zijn. | open |
+| A8 | Skills tegen slop en overbodige comments | Lisa schrijft eigen AI-skills die 'slop' en een overkill aan comments in code tegengaan (nov 2026, in uitvoering, al toegepast in haar projecten). Past bij A1, A7 en W7: niet in dezelfde week posten als W7. Invalshoek: AI mag meebouwen, maar het resultaat moet net en begrijpelijk zijn. | concept (week 52) |
