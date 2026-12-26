@@ -41,7 +41,7 @@ terugblik = [
 <p class='sub'>Een nieuwe website, projecten om te tonen en veel bijgeleerd. Een korte terugblik.</p></div>
 {FOOT.format(left='Swipe →', pill='collisa.be')}</div>"""),
     p53(CW, CH, f"""<div class='page'>{logo('02/03')}
-<div class='main'><div class='kicker'>&gt; wat ik liet zien</div>
+<div class='main'><div class='kicker'>&gt; waar ik aan werkte</div>
 <h1 style='font-size:96px'>Projecten<br>om te <mark>tonen.</mark></h1>
 <div class='svc'>
 <div><i>{icon('compass', 36)}</i><span>Gymna Elexeo Compass<small>begeleide keuzetool in 7 talen</small></span></div>
