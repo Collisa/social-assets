@@ -45,6 +45,8 @@ Regels voor de taak:
 | A2 AI + je bestaande systemen | LinkedIn- + Instagram-carrousel + story concept (week 51) |
 | A5 Wanneer een AI-chat op je site zinvol is | LinkedIn- + Instagram-carrousel + story concept (week 52), zonder link naar Kia Ora |
 | A8 Skills tegen slop en overbodige comments | LinkedIn + Instagram + story concept (week 52) |
+| Extra: Terugblik 2026 (geen nieuw onderwerp, enkel feiten hierboven) | LinkedIn- + Instagram-carrousel + story concept (week 53) |
+| Extra: Gelukkig nieuwjaar | LinkedIn + Instagram + story concept (week 53) |
 
 ## Open
 
